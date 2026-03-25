@@ -1,0 +1,13 @@
+{
+  "orchestrator": {
+    "url": "https://your-orchestrator-url.com",
+    "tenancy_name": "Default",
+    "username": "your_username",
+    "password": "your_password"
+  },
+  "ui": {
+    "default_folder_id": null,
+    "timezone": "America/Santiago",
+    "refresh_interval_seconds": 120
+  }
+}
